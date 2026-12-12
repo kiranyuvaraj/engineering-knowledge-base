@@ -1,0 +1,9 @@
+# core (all examples)
+fastmcp>=2.10
+python-dotenv
+# LLM calls inside tools (examples 07-09)
+groq
+# agent examples (05, 09)
+agno
+mcp
+ddgs
